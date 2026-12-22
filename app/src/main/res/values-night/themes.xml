@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.TempConverter"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Keep green branding -->
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/primary_green</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="colorTertiary">@color/dark_green</item>
+
+        <!-- Dark background -->
+        <item name="android:colorBackground">#172A23</item>
+        <item name="colorSurface">#20372D</item>
+        <item name="colorOnSurface">@color/white</item>
+
+        <item name="colorError">@color/error</item>
+
+        <item name="android:statusBarColor">#172A23</item>
+        <item name="android:navigationBarColor">#172A23</item>
+
+    </style>
+
+</resources>
